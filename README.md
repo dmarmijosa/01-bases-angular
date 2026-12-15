@@ -1,5 +1,8 @@
 # Bases
 
+[![Angular 13](https://img.shields.io/badge/Angular-13-DD0031?logo=angular&logoColor=white)](https://angular.dev/)
+[![TypeScript 4.6](https://img.shields.io/badge/TypeScript-4.6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.3.7.
 
 ## Development server
